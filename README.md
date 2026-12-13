@@ -68,6 +68,7 @@ Feedback and contributions are always welcome.
 ### Recent Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [job.nvim 1.6.1：两个截断 bug 和它的来路](https://wsdjeg.net/job-nvim-v1-6-1-release/)
 - [chat.nvim v1.12.0：缓存探针、用量账本与飞书权限](https://wsdjeg.net/chat-nvim-v1-12-0-release/)
 - [chat.nvim v1.11.0 与 v1.11.1：多 API Key 透明故障转移、截断续写与工具参数归一化](https://wsdjeg.net/chat-nvim-v1-11-0-release/)
 - [Nova v3.2.0：会话内消息搜索，和一次搜索栏返工](https://wsdjeg.net/nova-v3-2-0-release/)
@@ -82,5 +83,4 @@ Feedback and contributions are always welcome.
 - [回乡记：老学校与旧友](https://wsdjeg.net/back-to-hometown/)
 - [AI 越狱新姿势：当 Makefile 成为沙箱逃逸的后门](https://wsdjeg.net/ai-jailbreak-makefile-sandbox-escape/)
 - [Nova v2.0 发布：工具调用展示、会话置顶与更多改进](https://wsdjeg.net/nova-v2-0-release/)
-- [Learn Vim 第二十四章：Vim Runtime](https://wsdjeg.net/learn-vim-ch24-vim-runtime/)
 <!-- BLOG-POST-LIST:END -->
